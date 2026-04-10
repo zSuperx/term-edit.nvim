@@ -5,10 +5,6 @@ local coord = require 'term-edit.coord'
 local M = {}
 
 function M.enable()
-  m.map('<C-i>', function()
-    vim.cmd 'startinsert'
-  end)
-
   m.map('i', function()
     insert.insert_at(coord.get_coord '.')
   end)
